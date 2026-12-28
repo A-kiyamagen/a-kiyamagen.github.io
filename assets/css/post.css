@@ -332,3 +332,10 @@ html[data-theme="dark"] #share-x-btn:hover {
     color: #1c1a16;
   }
 }
+
+.post-content p {
+  text-indent: 1em;
+}
+.post-content p.caption {
+  text-indent: 0;
+}
