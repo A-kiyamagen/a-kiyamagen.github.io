@@ -231,3 +231,15 @@ body {
     color: #1d1d1d;
     text-decoration: none; /* 下線を非表示 */    
   }
+.site-footer {
+  margin-top: 4em;
+  padding: 2em 20px;
+  border-top: 1px solid #c0c0c0;
+  text-align: center;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.site-footer .social-links a {
+  margin: 0 0.8em;
+}

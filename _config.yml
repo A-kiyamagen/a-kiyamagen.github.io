@@ -1,7 +1,7 @@
 title: PopsicleRX
 description: A-kiyamaの過去ログ置き場
 baseurl: ""
-url: "https://A-kiyamgen.github.io"
+url: "https://a-kiyamagen.github.io"
 locale: "ja_JP"
 timezone: "Asia/Tokyo"
 markdown: kramdown
