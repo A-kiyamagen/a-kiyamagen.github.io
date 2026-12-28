@@ -303,38 +303,60 @@ a {
   color: #6f6a5e;
 }
 
-@media (prefers-color-scheme: dark) {
-  body {
+@media (prefers-color-scheme: dark) {html:not([data-theme="light"]) body {
     background-color: #1c1a16;
     color: #ece5d8;
-  }
-  .top-bar {
+  }html:not([data-theme="light"]) .top-bar {
     background-color: #1c1a16;
     border-bottom-color: #4a4438;
-  }
-  .top-bar .site-title,
-  .top-bar .site-title a,
-  .top-bar nav ul li a,
-  .social-links a {
+  }html:not([data-theme="light"]) .top-bar .site-title, html:not([data-theme="light"]) .top-bar .site-title a, html:not([data-theme="light"]) .top-bar nav ul li a, html:not([data-theme="light"]) .social-links a {
     color: #ece5d8;
-  }
-  .top-bar nav ul li a:hover {
+  }html:not([data-theme="light"]) .top-bar nav ul li a:hover {
     background-color: #5a322a;
-  }
-  a {
+  }html:not([data-theme="light"]) a {
     color: #e0654f;
-  }
-  .article-item {
+  }html:not([data-theme="light"]) .article-item {
     border-bottom-color: #4a4438;
-  }
-  .article-date, .article-excerpt, .article-empty, .article-more {
+  }html:not([data-theme="light"]) .article-date, html:not([data-theme="light"]) .article-excerpt, html:not([data-theme="light"]) .article-empty, html:not([data-theme="light"]) .article-more {
     color: #a89f8d;
-  }
-  .article-item h3 a:hover {
+  }html:not([data-theme="light"]) .article-item h3 a:hover {
     color: #e0654f;
-  }
-  .site-footer {
+  }html:not([data-theme="light"]) .site-footer {
     border-top-color: #4a4438;
     color: #a89f8d;
   }
+}
+
+html[data-theme="dark"] body {
+    background-color: #1c1a16;
+    color: #ece5d8;
+  }html[data-theme="dark"] .top-bar {
+    background-color: #1c1a16;
+    border-bottom-color: #4a4438;
+  }html[data-theme="dark"] .top-bar .site-title, html[data-theme="dark"] .top-bar .site-title a, html[data-theme="dark"] .top-bar nav ul li a, html[data-theme="dark"] .social-links a {
+    color: #ece5d8;
+  }html[data-theme="dark"] .top-bar nav ul li a:hover {
+    background-color: #5a322a;
+  }html[data-theme="dark"] a {
+    color: #e0654f;
+  }html[data-theme="dark"] .article-item {
+    border-bottom-color: #4a4438;
+  }html[data-theme="dark"] .article-date, html[data-theme="dark"] .article-excerpt, html[data-theme="dark"] .article-empty, html[data-theme="dark"] .article-more {
+    color: #a89f8d;
+  }html[data-theme="dark"] .article-item h3 a:hover {
+    color: #e0654f;
+  }html[data-theme="dark"] .site-footer {
+    border-top-color: #4a4438;
+    color: #a89f8d;
+  }
+
+
+#theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.3em;
+  cursor: pointer;
+  color: inherit;
+  padding: 0.5em;
+  line-height: 1;
 }
