@@ -10,6 +10,8 @@ kramdown:
 plugins:
 - jekyll-feed # RSSフィードを生成するプラグイン
 - jekyll-sitemap
+- jekyll-redirect-from
+permalink: /:slug/
 
 defaults:
 - scope: # 対象の範囲
