@@ -1,4 +1,7 @@
 ---
+slug: popsicle-report2022
+redirect_from:
+  - /zine/2022/12/30/Popsicle-Report2022.html
 layout: post
 category: zine
 author: 木山茜
