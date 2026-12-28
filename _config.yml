@@ -9,6 +9,7 @@ kramdown:
   hard_wrap: true # 改行を反映する
 plugins:
 - jekyll-feed # RSSフィードを生成するプラグイン
+- jekyll-sitemap
 
 defaults:
 - scope: # 対象の範囲
