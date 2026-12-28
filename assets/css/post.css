@@ -214,3 +214,33 @@
     line-height: 1.6;
   }
 }
+@media (prefers-color-scheme: dark) {
+  .post-title {
+    color: #f0f0f0;
+  }
+  .post-meta {
+    color: #aaa;
+  }
+  .post-content {
+    color: #e0e0e0;
+  }
+  .post-tags li a {
+    background-color: #333;
+    color: #e0e0e0;
+  }
+  .post-tags li a:hover {
+    background-color: #444;
+  }
+  .post-content code,
+  .post-content pre {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+  }
+  .post-content img {
+    border-color: #444;
+  }
+  .original-info,
+  .original-source {
+    border-top-color: #444;
+  }
+}

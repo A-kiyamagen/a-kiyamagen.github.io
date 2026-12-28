@@ -243,3 +243,30 @@ body {
 .site-footer .social-links a {
   margin: 0 0.8em;
 }
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+  }
+  .top-bar {
+    background-color: #1a1a1a;
+    border-bottom-color: #444;
+  }
+  .top-bar .site-title,
+  .top-bar .site-title a,
+  .top-bar nav ul li a,
+  .social-links a {
+    color: #e0e0e0;
+  }
+  .top-bar nav ul li a:hover {
+    background-color: #5a3a3a;
+  }
+  a {
+    color: #9ecbff;
+  }
+  .site-footer {
+    border-top-color: #444;
+    color: #999;
+  }
+}
