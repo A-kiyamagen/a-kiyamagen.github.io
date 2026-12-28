@@ -1,10 +1,10 @@
 ---
 layout: default
-title: 記事一覧
+title: 記事／日記一覧
 ---
 
 <section class="article-section">
-  <h2>記事</h2>
+  <h2>記事／日記</h2>
   {% assign articles = site.posts | where: "category", "article" %}
   {% if articles.size > 0 %}
   <ul class="article-list">
