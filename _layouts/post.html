@@ -65,6 +65,6 @@ layout: default
   </div>
 
   <div class="share-copy">
-    <a id="share-x-btn" href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}%0A{{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">SHARE ON X</a>
+    <a id="share-x-btn" href="https://twitter.com/intent/tweet?text={{ page.title | append: " / PopsicleRX" | url_encode }}%0A{{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">SHARE ON X</a>
   </div>
 </article>
