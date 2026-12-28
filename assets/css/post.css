@@ -33,7 +33,7 @@
     font-size: 2.5em;
     margin-bottom: 10px;
     line-height: 1.2;
-    color: #000000;
+    color: #22201c;
     background-color: transparent;
     padding: 0;
     display: block;
@@ -41,7 +41,7 @@
   }
   
   .post-meta {
-    color: #777;
+    color: #6f6a5e;
     font-size: 0.9em;
     margin-bottom: 15px;
     background-color: transparent;
@@ -69,8 +69,8 @@
   
   .post-tags li a {
     display: inline-block;
-    background-color: #eee;
-    color: #333;
+    background-color: #e7dfcd;
+    color: #22201c;
     padding: 5px 10px;
     border-radius: 5px;
     text-decoration: none;
@@ -78,14 +78,14 @@
   }
   
   .post-tags li a:hover {
-    background-color: #ddd;
+    background-color: #d8d0bf;
   }
   
   /* 記事の本文 */
   .post-content {
     line-height: 1.7;
     font-size: 1em;
-    color: #333;
+    color: #22201c;
   }
   
   .post-content h2 {
@@ -117,8 +117,8 @@
   }
   
   .post-content code {
-    background-color: #f4f4f4;
-    color: #333;
+    background-color: #efe9db;
+    color: #22201c;
     padding: 2px 5px;
     border-radius: 3px;
     font-family: monospace;
@@ -126,7 +126,7 @@
   }
   
   .post-content pre {
-    background-color: #f4f4f4;
+    background-color: #efe9db;
     padding: 15px;
     border-radius: 5px;
     overflow-x: auto;
@@ -146,7 +146,7 @@
     max-width: 80%; /* 親要素の80%までの幅に調整 */
     height: auto;    /* 高さの比率は維持 */
     margin: 20px auto; /* 前後の余白と中央寄せ */
-    border: 5px solid #ddd; /* 額縁のスタイル (太さ、種類、色) */
+    border: 5px solid #d8d0bf; /* 額縁のスタイル (太さ、種類、色) */
     box-sizing: border-box; /* padding, border を幅と高さに含める */
     border-radius: 5px;    /* 角を少し丸くする (お好みで) */
     box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.1); /* 影をつける (お好みで) */
@@ -157,15 +157,15 @@
   .original-source {
     margin-top: 30px;
     padding-top: 10px;
-    border-top: 1px solid #eee;
-    color: #777;
+    border-top: 1px solid #e7dfcd;
+    color: #6f6a5e;
     font-size: 0.9em;
   }
   
   .post-content .caption {
     display: block; /* ブロック要素として扱う */
     font-size: 0.8em; /* 少し小さめのフォントサイズ */
-    color: #777;     /* グレー系の色 */
+    color: #6f6a5e;     /* グレー系の色 */
     text-align: center; /* 中央寄せ */
     margin-top: 5px;   /* 画像との間のスペース */
     margin-bottom: 15px; /* 次の要素とのスペース */
@@ -216,31 +216,31 @@
 }
 @media (prefers-color-scheme: dark) {
   .post-title {
-    color: #f0f0f0;
+    color: #ece5d8;
   }
   .post-meta {
-    color: #aaa;
+    color: #a89f8d;
   }
   .post-content {
-    color: #e0e0e0;
+    color: #ece5d8;
   }
   .post-tags li a {
-    background-color: #333;
-    color: #e0e0e0;
+    background-color: #2e2a22;
+    color: #ece5d8;
   }
   .post-tags li a:hover {
-    background-color: #444;
+    background-color: #4a4438;
   }
   .post-content code,
   .post-content pre {
-    background-color: #2a2a2a;
-    color: #e0e0e0;
+    background-color: #2e2a22;
+    color: #ece5d8;
   }
   .post-content img {
-    border-color: #444;
+    border-color: #4a4438;
   }
   .original-info,
   .original-source {
-    border-top-color: #444;
+    border-top-color: #4a4438;
   }
 }

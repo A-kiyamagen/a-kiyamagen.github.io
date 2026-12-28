@@ -7,18 +7,18 @@
   margin-left: auto; /* 左右のマージンを auto に */
   margin-right: auto; /* 左右のマージンを auto に */
   z-index: 1000;
-  background-color: #e9e9e9;
+  background-color: #f7f3ea;
   padding: 1em 20px;
   display: flex;
   align-items: center;
   justify-content: center; /* 子要素を中央に配置 */
-  border-bottom: 1px solid #c0c0c0;
+  border-bottom: 1px solid #d8d0bf;
 }
 
 .top-bar .site-title {
   font-size: 2em;
   font-weight: bold;
-  color: #333;
+  color: #22201c;
   text-decoration: none;
   /* 中央に配置するためのスタイル */
   position: absolute;
@@ -32,7 +32,7 @@
   font-family: 'Bebas Neue', sans-serif; /* Bebas Neue を指定 */
   letter-spacing: 0.03em; /* 必要に応じて文字間を調整 */
   text-transform: uppercase; /* 全て大文字にするのもロゴっぽいです */
-  color: #1d1d1d;
+  color: #22201c;
   text-decoration: none; /* 下線を非表示 */
   cursor: default; /* マウスオーバー時のカーソルをデフォルトに戻す */
 }
@@ -57,7 +57,7 @@
 }
 
 .top-bar nav ul li a {
-  color: #1d1d1d;
+  color: #22201c;
   text-decoration: none;
   padding: 0.5em 1em;
   font-family: 'Smooch Sans', cursive; /* Smooch Sans を指定 */
@@ -65,7 +65,7 @@
 }
 
 .top-bar nav ul li a:hover {
-  background-color: #f7cbcb;
+  background-color: #f3d9d2;
 }
 
 /* レスポンシブ対応 (例: 768px 以下でメニューを折りたたむ) */
@@ -109,7 +109,7 @@ body {
   padding-left: 5%; /* 左側のパディング */
   padding-right: 5%; /* 右側のパディング */
   margin: 0; /* デフォルトのマージンをリセット */
-  background-color: #e9e9e9; /*  */
+  background-color: #f7f3ea; /*  */
 }
 
 /* レスポンシブ対応 (例: 768px 以下でメニューを折りたたむ) */
@@ -119,7 +119,7 @@ body {
     padding-left: 5%; /* 左側のパディング */
     padding-right: 5%; /* 右側のパディング */
     margin: 0; /* デフォルトのマージンをリセット */
-    background-color: #e9e9e9; /*  */
+    background-color: #f7f3ea; /*  */
   }
   }
 
@@ -148,7 +148,7 @@ body {
   }
   
   .project-card-index {
-    border: 1px solid #eee;
+    border: 1px solid #e7dfcd;
     border-radius: 5px;
     overflow: hidden;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05);
@@ -196,13 +196,13 @@ body {
   .project-date {
     display: block;
     font-size: 0.8em;
-    color: #777;
+    color: #6f6a5e;
     margin-bottom: 0.5em;
   }
   
   .project-excerpt {
     font-size: 0.9em;
-    color: #555;
+    color: #6f6a5e;
     margin-bottom: 0;
   }
   
@@ -216,7 +216,7 @@ body {
   .post-content {
     line-height: 1.7;
     font-size: 1em;
-    color: #333;
+    color: #22201c;
     font-family: 'Sawarabi Gothic', sans-serif; /* さわらびゴシックを指定 */
     /* 以前の font-family の指定があれば削除またはコメントアウトしてください */
     letter-spacing: 0.em; /* 必要に応じて文字間を調整 */
@@ -228,15 +228,15 @@ body {
     font-family: 'Bebas Neue', sans-serif; /* Bebas Neue を指定 */
     letter-spacing: 0.0em; /* 必要に応じて文字間を調整 */
     text-transform: uppercase; /* 全て大文字にするのもロゴっぽいです */
-    color: #1d1d1d;
+    color: #22201c;
     text-decoration: none; /* 下線を非表示 */    
   }
 .site-footer {
   margin-top: 4em;
   padding: 2em 20px;
-  border-top: 1px solid #c0c0c0;
+  border-top: 1px solid #d8d0bf;
   text-align: center;
-  color: #666;
+  color: #6f6a5e;
   font-size: 0.9em;
 }
 
@@ -244,29 +244,34 @@ body {
   margin: 0 0.8em;
 }
 
+
+a {
+  color: #c73e2e;
+}
+
 @media (prefers-color-scheme: dark) {
   body {
-    background-color: #1a1a1a;
-    color: #e0e0e0;
+    background-color: #1c1a16;
+    color: #ece5d8;
   }
   .top-bar {
-    background-color: #1a1a1a;
-    border-bottom-color: #444;
+    background-color: #1c1a16;
+    border-bottom-color: #4a4438;
   }
   .top-bar .site-title,
   .top-bar .site-title a,
   .top-bar nav ul li a,
   .social-links a {
-    color: #e0e0e0;
+    color: #ece5d8;
   }
   .top-bar nav ul li a:hover {
-    background-color: #5a3a3a;
+    background-color: #5a322a;
   }
   a {
-    color: #9ecbff;
+    color: #e0654f;
   }
   .site-footer {
-    border-top-color: #444;
-    color: #999;
+    border-top-color: #4a4438;
+    color: #a89f8d;
   }
 }
