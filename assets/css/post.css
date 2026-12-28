@@ -1,6 +1,6 @@
 /* 記事全体のコンテナ */
 .post {
-    max-width: 800px;
+    max-width: 680px;
     margin: 40px auto;
     padding: 20px;
   }
@@ -83,9 +83,17 @@
   
   /* 記事の本文 */
   .post-content {
-    line-height: 1.7;
-    font-size: 1em;
+    line-height: 1.9;
+    font-size: 1.05em;
     color: #22201c;
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    letter-spacing: 0.02em;
+  }
+
+  .post-title,
+  .post-content h2,
+  .post-content h3 {
+    font-family: 'Sawarabi Gothic', sans-serif;
   }
   
   .post-content h2 {
@@ -103,7 +111,7 @@
   }
   
   .post-content p {
-    margin-bottom: 15px;
+    margin-bottom: 1.4em;
   }
   
   .post-content ul,
