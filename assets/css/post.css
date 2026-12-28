@@ -298,3 +298,37 @@ html[data-theme="dark"] .post-title {
   font-size: 1em;
   padding: 0.45em 1.6em 0.35em;
 }
+
+#share-x-btn {
+  display: inline-block;
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.15em;
+  font-size: 1em;
+  color: #22201c;
+  border: 1px solid #22201c;
+  border-radius: 999px;
+  padding: 0.45em 1.6em 0.35em;
+  text-decoration: none;
+}
+#share-x-btn:hover {
+  background: #22201c;
+  color: #f7f3ea;
+}
+html[data-theme="dark"] #share-x-btn {
+  color: #ece5d8;
+  border-color: #ece5d8;
+}
+html[data-theme="dark"] #share-x-btn:hover {
+  background: #ece5d8;
+  color: #1c1a16;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) #share-x-btn {
+    color: #ece5d8;
+    border-color: #ece5d8;
+  }
+  html:not([data-theme="light"]) #share-x-btn:hover {
+    background: #ece5d8;
+    color: #1c1a16;
+  }
+}

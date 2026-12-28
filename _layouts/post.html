@@ -65,17 +65,6 @@ layout: default
   </div>
 
   <div class="share-copy">
-    <button id="share-copy-btn" type="button">SHARE</button>
-    <span id="share-copy-done" hidden>コピーしました</span>
+    <a id="share-x-btn" href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}%0A{{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">SHARE ON X</a>
   </div>
-  <script>
-    document.getElementById('share-copy-btn').addEventListener('click', function() {
-      var text = {{ page.title | jsonify }} + '\n' + {{ page.url | absolute_url | jsonify }};
-      navigator.clipboard.writeText(text).then(function() {
-        var done = document.getElementById('share-copy-done');
-        done.hidden = false;
-        setTimeout(function() { done.hidden = true; }, 2000);
-      });
-    });
-  </script>
 </article>
