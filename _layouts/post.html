@@ -63,4 +63,19 @@ layout: default
     {% if page.original %}<p>初出: {{ page.original }}</p>{% endif %}
     <p>印刷日: <span class="print-date"></span></p>
   </div>
+
+  <div class="share-copy">
+    <button id="share-copy-btn" type="button">タイトルとURLをコピー</button>
+    <span id="share-copy-done" hidden>コピーしました</span>
+  </div>
+  <script>
+    document.getElementById('share-copy-btn').addEventListener('click', function() {
+      var text = {{ page.title | jsonify }} + '\n' + {{ page.url | absolute_url | jsonify }};
+      navigator.clipboard.writeText(text).then(function() {
+        var done = document.getElementById('share-copy-done');
+        done.hidden = false;
+        setTimeout(function() { done.hidden = true; }, 2000);
+      });
+    });
+  </script>
 </article>

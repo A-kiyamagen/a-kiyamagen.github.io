@@ -265,3 +265,29 @@ html[data-theme="dark"] .post-title {
 
 
 .print-cover, .print-colophon { display: none; }
+
+.share-copy {
+  margin-top: 3em;
+  padding-top: 1.5em;
+  border-top: 1px solid #d8d0bf;
+  text-align: center;
+}
+#share-copy-btn {
+  background: none;
+  border: 1px solid #c73e2e;
+  color: #c73e2e;
+  border-radius: 999px;
+  padding: 0.6em 1.4em;
+  font-size: 0.95em;
+  cursor: pointer;
+}
+#share-copy-btn:hover {
+  background: #c73e2e;
+  color: #f7f3ea;
+}
+#share-copy-done {
+  display: block;
+  margin-top: 0.6em;
+  font-size: 0.85em;
+  color: #6f6a5e;
+}
