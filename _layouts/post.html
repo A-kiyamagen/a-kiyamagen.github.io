@@ -3,6 +3,12 @@ layout: default
 ---
 
 <article class="post">
+  <div class="print-cover">
+    <p class="print-cover-site">PopsicleRX</p>
+    <h1 class="print-cover-title">{{ page.title }}</h1>
+    {% if page.author %}<p class="print-cover-author">{{ page.author }}</p>{% endif %}
+    <p class="print-cover-date">{{ page.date | date: "%Y-%m-%d" }}</p>
+  </div>
   <header class="post-header">
    {% if page.cover %}
       {% assign cover_path = '/assets/img/posts/' | append: page.cover %}
@@ -48,5 +54,13 @@ layout: default
 
   <div class="post-content">
     {{ content }}
+  </div>
+
+  <div class="print-colophon">
+    <p class="print-colophon-title">{{ page.title }}</p>
+    {% if page.author %}<p>著者: {{ page.author }}</p>{% endif %}
+    <p>発行: PopsicleRX（{{ site.url }}）</p>
+    {% if page.original %}<p>初出: {{ page.original }}</p>{% endif %}
+    <p>印刷日: <span class="print-date"></span></p>
   </div>
 </article>

@@ -263,3 +263,5 @@ html[data-theme="dark"] .post-title {
     border-top-color: #4a4438;
   }
 
+
+.print-cover, .print-colophon { display: none; }

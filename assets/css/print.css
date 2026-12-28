@@ -89,3 +89,57 @@
     color: #000;
   }
 }
+
+/* ZINE配布用: 表紙・奥付・ノンブル */
+@media print {
+  @page {
+    @bottom-center {
+      content: counter(page);
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+      font-size: 9pt;
+      color: #555;
+    }
+  }
+  @page :first {
+    @bottom-center { content: none; }
+  }
+
+  .print-cover {
+    display: block;
+    break-after: page;
+    text-align: center;
+    padding-top: 55mm;
+  }
+  .print-cover-site {
+    font-size: 11pt;
+    letter-spacing: 0.3em;
+    color: #555;
+    margin-bottom: 18mm;
+  }
+  .print-cover-title {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+    font-size: 24pt;
+    line-height: 1.6;
+    margin-bottom: 12mm;
+  }
+  .print-cover-author { font-size: 13pt; margin-bottom: 6mm; }
+  .print-cover-date { font-size: 11pt; color: #555; }
+
+  .post-header { break-after: avoid; }
+  .post-header-image { display: none; }
+
+  .print-colophon {
+    display: block;
+    break-before: page;
+    padding-top: 120mm;
+    font-size: 10pt;
+    line-height: 2;
+  }
+  .print-colophon-title {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 13pt;
+    border-bottom: 0.5pt solid #000;
+    padding-bottom: 2mm;
+    margin-bottom: 4mm;
+  }
+}
