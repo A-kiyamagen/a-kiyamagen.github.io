@@ -1,0 +1,24 @@
+---
+layout: default
+title: 記事一覧
+---
+
+<section class="article-section">
+  <h2>記事</h2>
+  {% assign articles = site.posts | where: "category", "article" %}
+  {% if articles.size > 0 %}
+  <ul class="article-list">
+    {% for post in articles %}
+    <li class="article-item">
+      <span class="article-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% if post.excerpt %}
+        <p class="article-excerpt">{{ post.excerpt | strip_html | strip | truncate: 120 }}</p>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="article-empty">準備中</p>
+  {% endif %}
+</section>

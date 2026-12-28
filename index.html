@@ -10,7 +10,8 @@ layout: default
 <section class="portfolio-projects">
   <h2>同人誌／ZINE</h2>
   <ul class="project-list-index">
-    {% for post in site.posts %}
+    {% assign zines = site.posts | where: "category", "zine" %}
+    {% for post in zines %}
     <li class="project-card-index">
       <a href="{{ post.url | relative_url }}" class="project-link-image-index">
         {% assign image_path = '/assets/img/posts/' | append: post.cover %}
@@ -32,4 +33,24 @@ layout: default
     </li>
     {% endfor %}
   </ul>
+</section>
+<section class="article-section">
+  <h2>記事</h2>
+  {% assign articles = site.posts | where: "category", "article" %}
+  {% if articles.size > 0 %}
+  <ul class="article-list">
+    {% for post in articles limit: 10 %}
+    <li class="article-item">
+      <span class="article-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% if post.excerpt %}
+        <p class="article-excerpt">{{ post.excerpt | strip_html | strip | truncate: 120 }}</p>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="article-more"><a href="{{ '/articles/' | relative_url }}">記事一覧へ</a></p>
+  {% else %}
+  <p class="article-empty">準備中</p>
+  {% endif %}
 </section>

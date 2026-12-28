@@ -1,5 +1,6 @@
 ---
 layout: post
+category: zine
 author: 木山茜
 tags: [アイドル, 同人誌] # 記事に関連するキーワード
 original: "『Popsicle Report2022』PopsicleRX, コミックマーケット101新刊, 表紙イラスト:きた～のゆ～すけ, 発行日:2022年12月30日" # 初出情報
